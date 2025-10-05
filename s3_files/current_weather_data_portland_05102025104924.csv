@@ -1,0 +1,2 @@
+City,Weather_Description,temp_farenheit,feels_like_fahrenheit,min_temp_farenheit,max_temp_farenheit,pressure,wind_speed,time_of_record,sunrise_time,sunset_time
+Portland,clear sky,51.76,51.01,51.76,51.76,93,1.49,2025-10-05 03:49:18,2025-10-05 07:14:16,2025-10-05 07:14:16

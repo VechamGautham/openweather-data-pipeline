@@ -1,0 +1,14 @@
+[2025-10-04T09:56:18.459+0000] {processor.py:161} INFO - Started process (PID=36830) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:56:18.460+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-10-04T09:56:18.462+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:18.461+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:56:18.470+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:56:18.479+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:18.479+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-10-04T09:56:18.498+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:18.498+0000] {dag.py:3947} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-04T09:56:18.522+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.068 seconds
+[2025-10-04T09:57:11.828+0000] {processor.py:161} INFO - Started process (PID=36883) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:57:11.830+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2025-10-04T09:57:11.831+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:11.831+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:57:11.841+0000] {processor.py:840} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2025-10-04T09:57:11.937+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:11.937+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-10-04T09:57:11.955+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:11.955+0000] {dag.py:3947} INFO - Setting next_dagrun for example_short_circuit_decorator to 2025-10-03 00:00:00+00:00, run_after=2025-10-04 00:00:00+00:00
+[2025-10-04T09:57:11.978+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.155 seconds

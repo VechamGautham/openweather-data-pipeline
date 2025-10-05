@@ -1,0 +1,15 @@
+[2025-10-04T09:55:59.306+0000] {processor.py:161} INFO - Started process (PID=36807) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:55:59.307+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-10-04T09:55:59.309+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:55:59.309+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:55:59.311+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:55:59.323+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py took 0.023 seconds
+[2025-10-04T09:56:50.909+0000] {processor.py:161} INFO - Started process (PID=36861) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:56:50.910+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-10-04T09:56:50.912+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:50.912+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:56:50.914+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:56:50.925+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py took 0.021 seconds
+[2025-10-04T09:57:39.273+0000] {processor.py:161} INFO - Started process (PID=37140) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:57:39.275+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-10-04T09:57:39.276+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:39.276+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:57:39.278+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-10-04T09:57:39.289+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py took 0.021 seconds

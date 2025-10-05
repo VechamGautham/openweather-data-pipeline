@@ -1,0 +1,108 @@
+[2025-10-05T10:25:28.347+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-05T10:25:28.356+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_dag.transform_load_weather_data manual__2025-10-05T10:25:19.859570+00:00 [queued]>
+[2025-10-05T10:25:28.362+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_dag.transform_load_weather_data manual__2025-10-05T10:25:19.859570+00:00 [queued]>
+[2025-10-05T10:25:28.362+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2025-10-05T10:25:28.377+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): transform_load_weather_data> on 2025-10-05 10:25:19.859570+00:00
+[2025-10-05T10:25:28.383+0000] {standard_task_runner.py:64} INFO - Started process 11937 to run task
+[2025-10-05T10:25:28.387+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'weather_dag', 'transform_load_weather_data', 'manual__2025-10-05T10:25:19.859570+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/weather_dag.py', '--cfg-path', '/tmp/tmpnpckefzq']
+[2025-10-05T10:25:28.388+0000] {standard_task_runner.py:91} INFO - Job 33: Subtask transform_load_weather_data
+[2025-10-05T10:25:28.425+0000] {task_command.py:426} INFO - Running <TaskInstance: weather_dag.transform_load_weather_data manual__2025-10-05T10:25:19.859570+00:00 [running]> on host ip-172-31-36-15.ap-south-1.compute.internal
+[2025-10-05T10:25:28.490+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='vechamgautham2003@gmail.com' AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='weather_dag' AIRFLOW_CTX_TASK_ID='transform_load_weather_data' AIRFLOW_CTX_EXECUTION_DATE='2025-10-05T10:25:19.859570+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-05T10:25:19.859570+00:00'
+[2025-10-05T10:25:28.491+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-05T10:25:28.823+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-05T10:25:28.823+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow/dags/weather_dag.py", line 58, in transform_load_data
+    df_data.to_csv(f"s3://openweatherapidata/{dt_string}.csv",index=False,storage_options=aws_credentials)
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/core/generic.py", line 3989, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/io/common.py", line 728, in get_handle
+    ioargs = _get_filepath_or_buffer(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/pandas/io/common.py", line 430, in _get_filepath_or_buffer
+    file_obj = fsspec.open(
+               ^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/fsspec/core.py", line 459, in open
+    out = open_files(
+          ^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/fsspec/core.py", line 298, in open_files
+    fs.makedirs(parent, exist_ok=True)
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/fsspec/asyn.py", line 118, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/fsspec/asyn.py", line 103, in sync
+    raise return_result
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/fsspec/asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/s3fs/core.py", line 914, in _makedirs
+    await self._mkdir(path, create_parents=True)
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/s3fs/core.py", line 899, in _mkdir
+    await self._call_s3("create_bucket", **params)
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/s3fs/core.py", line 348, in _call_s3
+    return await _error_wrapper(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/s3fs/core.py", line 140, in _error_wrapper
+    raise err
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/s3fs/core.py", line 113, in _error_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/context.py", line 36, in wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/client.py", line 406, in _make_api_call
+    http, parsed_response = await self._make_request(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/client.py", line 432, in _make_request
+    return await self._endpoint.make_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/endpoint.py", line 116, in _send_request
+    request = await self.create_request(request_dict, operation_model)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/endpoint.py", line 104, in create_request
+    await self._event_emitter.emit(
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/hooks.py", line 68, in _emit
+    response = await resolve_awaitable(handler(**kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/_helpers.py", line 6, in resolve_awaitable
+    return await obj
+           ^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/signers.py", line 26, in handler
+    return await self.sign(operation_name, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/signers.py", line 83, in sign
+    auth = await self.get_auth_instance(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/aiobotocore/signers.py", line 164, in get_auth_instance
+    self.check_and_register_feature_id(cred_method)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AioRequestSigner' object has no attribute 'check_and_register_feature_id'
+[2025-10-05T10:25:28.836+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=weather_dag, task_id=transform_load_weather_data, run_id=manual__2025-10-05T10:25:19.859570+00:00, execution_date=20251005T102519, start_date=20251005T102528, end_date=20251005T102528
+[2025-10-05T10:25:28.853+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 33 for task transform_load_weather_data ('AioRequestSigner' object has no attribute 'check_and_register_feature_id'; 11937)
+[2025-10-05T10:25:28.880+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-10-05T10:25:28.891+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-05T10:25:28.892+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

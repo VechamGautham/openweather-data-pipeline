@@ -1,0 +1,14 @@
+[2025-10-04T09:56:10.449+0000] {processor.py:161} INFO - Started process (PID=36820) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:56:10.450+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-10-04T09:56:10.452+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:10.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:56:10.461+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:56:10.470+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:10.470+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-10-04T09:56:10.489+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:10.489+0000] {dag.py:3947} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-10-04T09:56:10.514+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.070 seconds
+[2025-10-04T09:57:01.362+0000] {processor.py:161} INFO - Started process (PID=36873) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:57:01.363+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-10-04T09:57:01.365+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:01.365+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:57:01.373+0000] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py
+[2025-10-04T09:57:01.470+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:01.470+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-10-04T09:57:01.486+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:01.486+0000] {dag.py:3947} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-10-04T09:57:01.522+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_xcom.py took 0.166 seconds

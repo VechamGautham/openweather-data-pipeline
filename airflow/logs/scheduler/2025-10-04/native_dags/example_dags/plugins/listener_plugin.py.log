@@ -1,0 +1,15 @@
+[2025-10-04T09:56:02.119+0000] {processor.py:161} INFO - Started process (PID=36811) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:02.120+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-10-04T09:56:02.125+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:02.121+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:02.133+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:02.156+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.051 seconds
+[2025-10-04T09:56:53.580+0000] {processor.py:161} INFO - Started process (PID=36864) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:53.582+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-10-04T09:56:53.583+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:53.583+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:53.586+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:56:53.597+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.022 seconds
+[2025-10-04T09:57:41.221+0000] {processor.py:161} INFO - Started process (PID=37143) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:57:41.223+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py for tasks to queue
+[2025-10-04T09:57:41.225+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:41.224+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:57:41.227+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py
+[2025-10-04T09:57:41.239+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/plugins/listener_plugin.py took 0.024 seconds

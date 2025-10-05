@@ -1,0 +1,45 @@
+[2025-10-04T09:55:58.105+0000] {processor.py:161} INFO - Started process (PID=36806) to work on /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:55:58.106+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow/dags/weather_dag.py for tasks to queue
+[2025-10-04T09:55:58.109+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:55:58.108+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:55:58.126+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:55:58.117+0000] {dagbag.py:355} ERROR - Failed to import: /home/ubuntu/airflow/dags/weather_dag.py
+Traceback (most recent call last):
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/airflow/dags/weather_dag.py", line 31, in <module>
+    extract_weather_data = SimpleHttpOperator(
+                           ^^^^^^^^^^^^^^^^^^
+NameError: name 'SimpleHttpOperator' is not defined
+[2025-10-04T09:55:58.134+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:55:58.166+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow/dags/weather_dag.py took 0.069 seconds
+[2025-10-04T09:56:49.763+0000] {processor.py:161} INFO - Started process (PID=36860) to work on /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:56:49.764+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow/dags/weather_dag.py for tasks to queue
+[2025-10-04T09:56:49.766+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:49.765+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:56:49.778+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:49.773+0000] {dagbag.py:355} ERROR - Failed to import: /home/ubuntu/airflow/dags/weather_dag.py
+Traceback (most recent call last):
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/airflow/dags/weather_dag.py", line 31, in <module>
+    extract_weather_data = SimpleHttpOperator(
+                           ^^^^^^^^^^^^^^^^^^
+NameError: name 'SimpleHttpOperator' is not defined
+[2025-10-04T09:56:49.782+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:56:49.803+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow/dags/weather_dag.py took 0.046 seconds
+[2025-10-04T09:57:38.136+0000] {processor.py:161} INFO - Started process (PID=37139) to work on /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:57:38.138+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow/dags/weather_dag.py for tasks to queue
+[2025-10-04T09:57:38.140+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:38.139+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:57:38.151+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:38.146+0000] {dagbag.py:355} ERROR - Failed to import: /home/ubuntu/airflow/dags/weather_dag.py
+Traceback (most recent call last):
+  File "/home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/airflow/dags/weather_dag.py", line 31, in <module>
+    extract_weather_data = SimpleHttpOperator(
+                           ^^^^^^^^^^^^^^^^^^
+NameError: name 'SimpleHttpOperator' is not defined
+[2025-10-04T09:57:38.156+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow/dags/weather_dag.py
+[2025-10-04T09:57:38.176+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow/dags/weather_dag.py took 0.045 seconds

@@ -1,0 +1,10 @@
+[2025-10-04T09:56:43.150+0000] {processor.py:161} INFO - Started process (PID=36853) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:56:43.150+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2025-10-04T09:56:43.152+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:56:43.152+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:56:43.154+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:56:43.165+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.020 seconds
+[2025-10-04T09:57:36.505+0000] {processor.py:161} INFO - Started process (PID=37137) to work on /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:57:36.506+0000] {processor.py:830} INFO - Processing file /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py for tasks to queue
+[2025-10-04T09:57:36.508+0000] {logging_mixin.py:188} INFO - [2025-10-04T09:57:36.508+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:57:36.511+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py
+[2025-10-04T09:57:36.522+0000] {processor.py:183} INFO - Processing /home/ubuntu/airflow-venv/lib/python3.12/site-packages/airflow/example_dags/example_branch_operator_decorator.py took 0.023 seconds

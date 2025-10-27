@@ -21,7 +21,7 @@ def transform_load_data(task_instance):
     feels_like_fahrenheit = kelvin_to_fahrenheit(data['main']['feels_like'])
     min_temp_farenheit = kelvin_to_fahrenheit(data['main']['temp_min'])
     max_temp_farenheit = kelvin_to_fahrenheit(data['main']['temp_max'])
-    pressure = data['main']['humidity']
+    pressure = data['main']['pressure']
     wind_speed = data['wind']['speed']
     time_of_record = datetime.utcfromtimestamp(data['dt'] + data['timezone'])
     sunrise_time = datetime.utcfromtimestamp(data['sys']['sunrise'] + data['timezone'])
